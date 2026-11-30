@@ -29,6 +29,7 @@ import game.Globals
 import game.core.context.RealContextFactory
 import game.core.context.ServerContext
 import game.core.mongo.RuntimeMongoCollections
+import game.core.routes.GameRoutes
 import game.core.routes.fileRoutes
 import io.ktor.server.engine.*
 import io.ktor.server.netty.*
@@ -105,6 +106,7 @@ fun main() = runBlocking {
         routing {
             fileRoutes()
             with(BackstageRoutes(serverContext, backstageToken)) { install() }
+            with(GameRoutes()) { install() }
         }
     }.start()
 
