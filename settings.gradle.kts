@@ -1,4 +1,4 @@
-rootProject.name = "Encore"
+rootProject.name = "DF2D-Server"
 
 dependencyResolutionManagement {
     repositories {
