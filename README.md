@@ -1,6 +1,19 @@
 # DF2D
 
-Dead Frontier 2D server emulator. Legacy 2D version from before ~2016.
+Dead Frontier 2D server emulator. Legacy 2D version from before ~2016 V0.53.
+
+*This project tries to reconstruct the game server-side behavior. Client files and assets are not included.*
+
+# Progress
+
+As of now, we have successfully opened the game. However, entering the game in single player mode causes the game to crash without any reasons.
+
+<img src="1.png" width="400">
+
+<img src="2.png" width="400">
+
+- Using native Flash, the plugin just crash afterwards.
+- Using Ruffle, no crash but each frame takes up to 15s to render.
 
 # Server Manual
 

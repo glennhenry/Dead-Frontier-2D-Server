@@ -18,9 +18,6 @@ class GameRoutes : RouteHandler {
         get("/DF2D.swf") {
             call.respondFile(File("assets/DF2D.swf"))
         }
-        get("/DeadFrontierOnline_secure.swf") {
-            call.respondFile(File("assets/DeadFrontierOnline_secure.swf"))
-        }
         get("/server.txt") {
             // skip server.txt and hardcode server IP and port in client
             call.respond(HttpStatusCode.OK)
